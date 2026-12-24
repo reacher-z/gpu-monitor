@@ -754,7 +754,7 @@ A `CITATION.cff` file is included in the repository for Zotero, Mendeley, and Gi
 
 **Yuxuan Zhang** ([reacher-z](https://github.com/reacher-z)) — ML researcher working on agentic AI and LLM systems. Builds open-source tools for ML infrastructure.
 
-[Homepage](https://reacher-z.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=CTY_8xgAAAAJ) · [Twitter/X](https://twitter.com/ReacherZhang) · [GitHub](https://github.com/reacher-z)
+[Homepage](https://yuxuan.world/) · [Citation Hub (`CITEME.bib`)](https://yuxuan.world/citation/) · [Google Scholar](https://scholar.google.com/citations?user=CTY_8xgAAAAJ) · [Twitter/X](https://twitter.com/ReacherZhang) · [GitHub](https://github.com/reacher-z)
 
 If this tool saved your GPU-hours or helped you catch a crash before it ruined a training run, feedback and contributions are always welcome.
 
